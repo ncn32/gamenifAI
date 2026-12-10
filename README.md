@@ -1,2 +1,2 @@
-# gamenifAI - Game-Magnify-AI
+# gamenifAI - Game-Engine-Magnify-AI
 AI Engine to magnify old games
